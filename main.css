@@ -1,0 +1,10 @@
+.main{
+    height: 100vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(0,0,0,0.5) , rgba(0,0,0,0.5)), url(../Task07/img/imageye___-_imgi_12_hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
